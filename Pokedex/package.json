@@ -8,7 +8,15 @@
     "start": "cd backend && npm start",
     "dev": "npm run start"
   },
-  "keywords": ["pokemon", "pokedex", "express", "api"],
+  "keywords": [
+    "pokemon",
+    "pokedex",
+    "express",
+    "api"
+  ],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
 }
